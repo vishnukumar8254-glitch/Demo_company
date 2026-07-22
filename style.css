@@ -5,14 +5,28 @@
   font-family: Arial, sans-serif;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background: #f5f5f5;
-  scroll-behavior: smooth;
 }
 
 .logo {
   font-size: 100px;
   font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  background-color: rgb(127, 127, 221);
+  color: white;
+}
+.idea {
+  font-size: 25px;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+  background-color: rgb(203, 243, 110);
+  color: white;
+  text-align: center;
 }
 
 low {
@@ -33,11 +47,12 @@ low {
 .nav a {
   color: #a52626;
   text-decoration: none;
-  padding: 0 10px;
+  padding: 0;
   font-size: 35px;
-  margin: 0 10px;
+  margin: 10px;
   border-radius: 5px;
   transition: background-color 0.3s ease;
+  margin-top: 60px;
 }
 
 .nav a:hover {
@@ -45,18 +60,19 @@ low {
   color: #f6f7ef;
 }
 
-.btn {
-  padding: 12px 25px;
-  background-color: #ff6600;
+.but {
+  padding: 5px 25px;
+  background-color: #a52626;
   color: white;
   border: none;
   border-radius: 5px;
   cursor: pointer;
+  margin-top: 60px;
   transition: 0.3s;
-  font-size: 30px;
+  font-size: 28px;
 }
 
-.btn:hover {
+.but:hover {
   background-color: hsl(0, 39%, 32%);
 }
 
@@ -119,8 +135,12 @@ low {
   width: 300px;
   padding: 30px;
   text-align: center;
+  transition: 0.3s ease;
   border-radius: 10px;
   box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+.card:hover {
+  transform: translateY(-25px);
 }
 
 .card h3 {
@@ -140,11 +160,59 @@ low {
   gap: 5rem;
   font-size: 18px;
 }
+.profile {
+  transition: transform 0.8s ease;
+  transform-style: preserve-3d;
+}
+.profile:hover {
+  transform: perspective(600px) rotateY(20deg);
+}
+
 .intro h1 {
   color: #a52626;
 }
 .intro {
   flex: 1;
+  line-height: 1.6;
+}
+.g h3 {
+  text-align: center;
+  font-size: 30px;
+}
+.g p {
+  text-align: center;
+  font-size: 15px;
+  gap: 45px;
+  margin-bottom: 25px;
+}
+.intr {
+  flex: 1;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.in {
+  flex: 1;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.int {
+  flex: 1;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.con h1 {
+  text-align: center;
+  color: #a52626;
+}
+.con pre {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  position: relative;
+  z-index: 10;
 }
 footer {
   background: #a52626;
